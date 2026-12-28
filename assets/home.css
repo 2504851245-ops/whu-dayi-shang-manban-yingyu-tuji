@@ -1,0 +1,725 @@
+.campus {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 24px;
+  min-height: clamp(280px, 25.9vw, 306px);
+  display: flex;
+  align-items: center;
+  background: #eaf3ff url('./campus.webp') center center/100% 100% no-repeat;
+}
+.hero-copy {
+  padding: 42px 4.3%;
+  max-width: 65%;
+}
+.course,
+.route-tip,
+.progress-label,
+.progress-label span,
+.progress-label button,
+.step,
+.step-title,
+.step-title > span,
+.step-link,
+.step-go,
+.scores-inner,
+.score-links a,
+.shortcut {
+  display: flex;
+  align-items: center;
+}
+.course {
+  gap: 9px;
+  color: #285489;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  font-size: 14px;
+}
+.course > span {
+  display: inline-block;
+  background: #87a2c3;
+  width: 1px;
+  height: 13px;
+  margin: 0 3px;
+}
+.course > i {
+  font-style: normal;
+}
+.campus h1 {
+  font-size: clamp(31px, 3.4vw, 44px);
+  letter-spacing: -0.012em;
+  font-weight: 800;
+  line-height: 1.28;
+  margin: 14px 0 10px;
+  color: #112f5c;
+}
+.campus h1 span {
+  white-space: nowrap;
+}
+.campus p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #415c7d;
+}
+.campus .actions {
+  margin-top: 27px;
+  gap: 14px;
+}
+.campus .btn {
+  min-height: 48px;
+  min-width: 132px;
+  border-radius: 12px;
+  padding-inline: 22px;
+}
+.campus .btn.primary {
+  box-shadow: 0 4px 11px #2252bb21;
+}
+.campus .primary .icon {
+  fill: currentColor;
+  stroke-width: 1.3;
+}
+.syllabus {
+  color: #254a7b;
+  border: 1px solid #b9cfe9;
+  background: #ffffffa8;
+}
+.syllabus:hover {
+  background: #fff;
+}
+.dashboard {
+  margin-top: 26px;
+}
+.route .section-head {
+  margin-bottom: 17px;
+}
+.progress-label {
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--sub);
+  gap: 10px;
+  min-height: 26px;
+}
+.progress-label span {
+  gap: 14px;
+}
+.progress-label b {
+  font-weight: 550;
+  color: var(--text);
+}
+.progress-label > span > span::before {
+  content: '';
+  width: 3px;
+  height: 3px;
+  background: #a5b2c7;
+  border-radius: 50%;
+}
+.progress-label button {
+  font-size: 12px;
+  gap: 5px;
+  min-height: 27px;
+}
+#steps-progress {
+  margin: 8px 0 5px;
+}
+#step-list {
+  padding: 0;
+  list-style: none;
+}
+.step {
+  position: relative;
+  isolation: isolate;
+  gap: 12px;
+}
+.step-check {
+  position: relative;
+  width: 28px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.step-check input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  opacity: 0;
+}
+.step-check span {
+  height: 21px;
+  width: 21px;
+  border-radius: 50%;
+  border: 1.6px solid #b5c5dc;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: transparent;
+  pointer-events: none;
+}
+.step-check input:focus-visible + span {
+  outline: 3px solid #80a5ee;
+  outline-offset: 3px;
+}
+.step-check input:checked + span {
+  background: var(--teal);
+  color: white;
+  border-color: var(--teal);
+}
+.step-check .icon {
+  stroke-width: 3;
+}
+.step:not(:last-child)::after {
+  content: '';
+  height: calc(100% - 32px);
+  width: 1px;
+  left: 13px;
+  top: calc(50% + 16px);
+  border-left: 2px dotted #dde5f1;
+  position: absolute;
+  z-index: -1;
+}
+.step-link {
+  flex: 1;
+  gap: 17px;
+  min-width: 0;
+  padding: 24px 0;
+  min-height: 110px;
+}
+.step + .step .step-link {
+  border-top: 1px solid var(--rule);
+}
+.step-copy {
+  flex: 1;
+}
+.step h3 {
+  font-size: 18px;
+}
+.step-title {
+  flex-wrap: wrap;
+  gap: 4px 15px;
+}
+.step-title > span {
+  gap: 5px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.step-copy p {
+  color: var(--sub);
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.65;
+}
+.step-go {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  gap: 4px;
+}
+.step-go svg {
+  stroke-width: 2;
+}
+.complete h3 {
+  color: var(--teal);
+}
+.complete .step-go {
+  color: var(--sub);
+}
+.route-tip {
+  padding: 12px 14px;
+  gap: 9px;
+  background: #f4f7fc;
+  color: #526885;
+  font-size: 13px;
+  border-radius: 10px;
+}
+.route-tip svg {
+  color: #547cba;
+}
+.scores,
+.fast {
+  padding: 22px 25px;
+}
+.scores h2,
+.fast h2 {
+  font-size: 19px;
+}
+.scores-inner {
+  gap: clamp(16px, 2.1vw, 36px);
+  padding: 17px 0 20px;
+  justify-content: space-around;
+}
+.donut {
+  width: 43%;
+  max-width: 140px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(
+    #356cdc 0 34.5%,
+    white 34.5% 35.1%,
+    #20a593 35.1% 69.45%,
+    white 69.45% 70%,
+    #f7ac5d 70% 84.45%,
+    white 84.45% 85%,
+    #9474db 85% 99.45%,
+    white 99.45%
+  );
+}
+.donut div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 75%;
+  aspect-ratio: 1;
+  background: #fff;
+  border-radius: 50%;
+}
+.donut strong {
+  font: 700 clamp(25px, 2.4vw, 32px)/1.15 var(--face);
+  letter-spacing: -1px;
+}
+.donut small {
+  font-size: 12px;
+  margin-top: 3px;
+}
+.score-links {
+  flex: 1;
+  max-width: 175px;
+}
+.score-links a {
+  gap: 10px;
+  min-height: 34px;
+  font-size: 14px;
+  color: var(--text);
+}
+.score-links b {
+  font-weight: 700;
+  color: var(--ink);
+  margin-left: auto;
+  font-size: 15px;
+}
+.score-links span {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sub);
+}
+.score-links i {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #356cdc;
+}
+.score-links .read i {
+  background: #20a593;
+}
+.score-links .translate i {
+  background: #f7ac5d;
+}
+.score-links .write i {
+  background: #9474db;
+}
+.scope-note {
+  font-size: 13px;
+  border-top: 1px solid var(--rule);
+  padding-top: 16px;
+  color: var(--sub);
+}
+.scope-note b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.fast {
+  padding-bottom: 10px;
+}
+.fast h2 {
+  margin-bottom: 10px;
+}
+.shortcut {
+  gap: 12px;
+  min-height: 59px;
+}
+.shortcut .thumb {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+.shortcut .thumb svg {
+  width: 19px;
+  height: 19px;
+}
+.shortcut > div {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.shortcut b {
+  font-weight: 600;
+  font-size: 15px;
+}
+.shortcut small {
+  font-size: 12px;
+}
+.shortcut > svg {
+  color: #7b8fa8;
+}
+.shortcut + .shortcut {
+  border-top: 1px solid var(--rule);
+}
+@media (hover: hover) {
+  .step-link:hover h3,
+  .shortcut:hover b,
+  .score-links a:hover,
+  .progress-label button:hover {
+    color: var(--blue);
+  }
+  .step-check:hover span {
+    border-color: var(--blue);
+  }
+  .step-link:hover .step-go {
+    text-decoration: underline;
+  }
+}
+@media (min-width: 931px) and (max-width: 1110px) {
+  .step-go span {
+    display: none;
+  }
+  .step-link {
+    gap: 13px;
+  }
+  .step {
+    gap: 8px;
+  }
+  .fast,
+  .scores {
+    padding-inline: 19px;
+  }
+  .shortcut {
+    gap: 8px;
+  }
+  .shortcut small {
+    font-size: 11px;
+  }
+  .step-copy p {
+    font-size: 13px;
+  }
+  .step h3 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 930px) {
+  .campus {
+    min-height: 252px;
+  }
+  .campus h1 {
+    font-size: 3.58vw;
+  }
+  .campus p {
+    font-size: 14px;
+  }
+  .hero-copy {
+    padding: 27px 3.8%;
+  }
+  .campus .actions {
+    margin-top: 20px;
+  }
+  .dashboard {
+    margin-top: 20px;
+  }
+  .dashboard .stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shortcut {
+    gap: 9px;
+  }
+}
+@media (max-width: 760px) {
+  .campus {
+    border-radius: 18px;
+    min-height: 238px;
+    background-size: auto 100%;
+    background-position: 62% 50%;
+  }
+  .campus::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, #eaf3ff 0%, #eaf3ffe6 27%, #eaf3ff00 73%);
+  }
+  .hero-copy {
+    padding: 23px;
+  }
+  .campus h1 {
+    font-size: 27px;
+    line-height: 1.2;
+  }
+  .campus h1 span {
+    display: block;
+  }
+  .campus p {
+    display: none;
+  }
+  .course {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .course svg {
+    width: 16px;
+  }
+  .campus .btn {
+    min-width: 0;
+    min-height: 42px;
+    font-size: 14px;
+    padding: 11px 15px;
+    border-radius: 10px;
+    gap: 7px;
+  }
+  .campus .actions {
+    gap: 9px;
+    margin-top: 17px;
+  }
+  .step-link {
+    gap: 13px;
+    padding: 17px 0;
+    min-height: 98px;
+  }
+  .step {
+    gap: 7px;
+  }
+  .step-go span {
+    display: none;
+  }
+  .step-go {
+    color: #8095b2;
+  }
+  .step-copy p {
+    font-size: 13px;
+  }
+  .step h3 {
+    font-size: 16px;
+  }
+  .dashboard {
+    margin-top: 16px;
+  }
+  .seg a,
+  .seg button {
+    font-size: 13px;
+    padding-inline: 12px;
+  }
+  .scores,
+  .fast {
+    padding: 18px 19px;
+  }
+  .scores-inner {
+    gap: 26px;
+  }
+}
+@media (max-width: 670px) {
+  .dashboard .stack {
+    grid-template-columns: 1fr;
+  }
+  .campus {
+    background-size: 140% 100%;
+    background-position: 77% center;
+  }
+  .campus::before {
+    background: linear-gradient(90deg, #eaf3ff 2%, #eaf3ffe6 25%, #eaf3ff0a 70%);
+  }
+  .hero-copy {
+    max-width: 85%;
+  }
+  .campus {
+    min-height: 217px;
+  }
+  .scores-inner {
+    justify-content: center;
+    gap: 36px;
+  }
+  .step-title {
+    gap: 3px 10px;
+  }
+  .step-title span {
+    font-size: 12px;
+  }
+  .step-link {
+    gap: 10px;
+  }
+  .step-link .thumb {
+    width: 40px;
+    height: 40px;
+  }
+  .step-link .thumb svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+@media (max-width: 530px) {
+  .campus {
+    min-height: 213px;
+    background-position: 67% center;
+    background-size: 165% 100%;
+  }
+  .campus::before {
+    background: linear-gradient(90deg, #eaf3ff 0%, #eaf3ffea 30%, #eaf3ff70 52%, #eaf3ff00 74%);
+  }
+  .hero-copy {
+    padding: 20px;
+    max-width: 100%;
+  }
+  .campus h1 {
+    font-size: clamp(23px, 6.6vw, 30px);
+    margin-top: 13px;
+    line-height: 1.25;
+  }
+  .campus .actions {
+    margin-top: 18px;
+    gap: 9px;
+  }
+  .campus .btn {
+    padding: 10px 12px;
+    font-size: 13px;
+    min-height: 42px;
+  }
+  .campus .btn.syllabus {
+    background: #fffffff0;
+    border-color: #cfdef0;
+  }
+  .campus .btn svg {
+    width: 15px;
+  }
+  .course {
+    font-size: 11px;
+  }
+  .route .section-head {
+    margin-bottom: 10px;
+  }
+  .route .section-head h2 {
+    font-size: 18px;
+  }
+  .seg {
+    gap: 1px;
+    padding: 3px;
+    border-radius: 10px;
+  }
+  .seg button {
+    font-size: 12.5px;
+    padding: 6px 9px;
+    border-radius: 8px;
+  }
+  .progress-label {
+    font-size: 12px;
+  }
+  #steps-progress {
+    margin: 6px 0;
+    height: 5px;
+  }
+  .step {
+    gap: 7px;
+  }
+  .step-check {
+    width: 24px;
+  }
+  .step-check span {
+    width: 19px;
+    height: 19px;
+  }
+  .step:not(:last-child)::after {
+    left: 11px;
+  }
+  .step-copy p {
+    font-size: 12.5px;
+    line-height: 1.55;
+    margin-top: 5px;
+  }
+  .step-link {
+    min-height: 100px;
+    padding: 16px 0;
+    gap: 10px;
+  }
+  .step-go {
+    margin-left: -7px;
+  }
+  .route-tip {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .dashboard .route {
+    padding: 16px;
+  }
+}
+@media (max-width: 380px) {
+  .course span,
+  .course i {
+    display: none;
+  }
+  .campus {
+    min-height: 198px;
+    background-position: 63% center;
+  }
+  .hero-copy {
+    padding: 18px 16px;
+  }
+  .route .section-head {
+    gap: 4px;
+  }
+  .route .section-head h2 {
+    font-size: 16px;
+  }
+  .seg button {
+    font-size: 12px;
+    padding-inline: 7px;
+  }
+  .dashboard .route {
+    padding: 14px;
+  }
+  .step-link {
+    gap: 9px;
+  }
+  .step-check {
+    width: 20px;
+  }
+  .step:not(:last-child)::after {
+    left: 9px;
+  }
+  .step-title span svg {
+    display: none;
+  }
+  .step-link .thumb {
+    width: 34px;
+    height: 36px;
+    border-radius: 11px;
+  }
+  .step-link .thumb svg {
+    width: 19px;
+  }
+  .step-title {
+    gap: 2px 6px;
+  }
+  .step h3 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 350px) {
+  .route .section-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .route .seg button {
+    flex: 1;
+  }
+  .step-link .thumb {
+    display: none;
+  }
+  .progress-label span {
+    gap: 7px;
+  }
+  .scores-inner {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,110 @@
+.listen-note {
+  font-size: 14px;
+  color: var(--sub);
+  margin: 8px 0 16px;
+}
+.audio-notes .list-part {
+  font-size: 14px;
+  letter-spacing: 0;
+  font-weight: 650;
+  margin-top: 18px;
+  padding: 8px 13px;
+  border-radius: 8px;
+  background: #edf3fb;
+  color: #2d558e;
+}
+.clip,
+.other-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 14px 0;
+  line-height: 1.55;
+}
+.clip + .clip,
+.other-row + .other-row {
+  border-top: 1px solid var(--rule);
+}
+.clip-kind {
+  flex: none;
+  color: var(--sub);
+  min-width: 52px;
+  font-size: 13px;
+}
+.clip div,
+.other-row span:nth-child(2) {
+  flex: 1;
+}
+.clip b,
+.other-row > span {
+  font-size: 15px;
+}
+.clip p {
+  font-size: 13px;
+  color: var(--sub);
+  margin-top: 4px;
+  line-height: 1.65;
+}
+.pg {
+  flex: none;
+  font-size: 13px !important;
+  font-weight: 600;
+  color: var(--blue);
+}
+.other-clips,
+.audio-bottom {
+  border-top: 1px solid var(--border);
+  margin-top: 5px;
+}
+.other-clips summary {
+  font-size: 14px;
+}
+.other-row small {
+  width: 128px;
+}
+.audio-bottom {
+  padding-top: 13px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.audio-bottom span {
+  display: block;
+}
+.audio-bottom a {
+  margin-right: 16px;
+}
+.save-check {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.45;
+  min-height: 44px;
+}
+.save-check:has(:checked) {
+  color: var(--teal);
+}
+@media (max-width: 600px) {
+  .clip,
+  .other-row {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .clip-kind {
+    min-width: 40px;
+    font-size: 12px;
+  }
+  .clip p {
+    font-size: 13px;
+  }
+  .other-row small {
+    width: 100%;
+    margin-bottom: -4px;
+  }
+  .other-row > span {
+    font-size: 14px;
+  }
+  .audio-bottom {
+    font-size: 13px;
+  }
+}

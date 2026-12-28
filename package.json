@@ -1,0 +1,9 @@
+{
+  "name": "whu-english-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "offline": "node tools/precache.mjs",
+    "test": "node tools/check.mjs"
+  }
+}

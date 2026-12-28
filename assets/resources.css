@@ -1,0 +1,355 @@
+@import url('./library.css');
+.resource-layout {
+  grid-template-columns: minmax(0, 2fr) minmax(305px, 1fr);
+}
+.source-list {
+  padding-bottom: 10px;
+}
+.mobile-extra {
+  display: none;
+}
+#categories,
+.source-meta,
+.source-grid a,
+.resource-links,
+.handbook .actions {
+  display: flex;
+  align-items: center;
+}
+#categories {
+  justify-content: flex-start;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 15px 0 18px;
+}
+#categories button {
+  padding: 7px 17px;
+  border-radius: 20px;
+  background: #eff3f9;
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 550;
+  min-height: 38px;
+}
+#categories [aria-pressed='true'] {
+  background: var(--blue);
+  color: white;
+}
+#found {
+  font-size: 15px;
+}
+.resource {
+  border-top: 1px solid var(--rule);
+}
+.resource summary {
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 22px 0;
+}
+.resource summary::after {
+  margin: 12px 5px 0 auto;
+}
+.resource[open] summary {
+  margin-bottom: 0;
+  padding-bottom: 13px;
+}
+.resource summary > div {
+  min-width: 0;
+}
+.source-meta {
+  gap: 12px;
+  margin: 0 0 7px;
+  flex-wrap: wrap;
+}
+.source-meta span {
+  color: var(--tone);
+  font-weight: 600;
+  font-size: 12px;
+}
+.source-meta small {
+  font-weight: 400;
+  font-size: 12px;
+}
+.source-meta small + small {
+  border-left: 1px solid var(--border);
+  line-height: 1.1;
+  padding-left: 12px;
+}
+.resource h3 {
+  font-size: 17px;
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+.resource summary p {
+  margin-top: 5px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--sub);
+}
+.resource[open] h3 {
+  color: var(--blue);
+}
+.material {
+  margin: 0 0 22px 66px;
+  background: #f7f9fd;
+  padding: 17px 20px 14px;
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+}
+.material > .link {
+  margin-top: 8px;
+}
+.material > p {
+  font-size: 14px;
+}
+.material .audio-notes .list-part {
+  background: #e8effa;
+}
+.resource-links {
+  align-items: stretch;
+  flex-direction: column;
+  margin-top: 12px;
+}
+.resource-links a,
+.source-grid a,
+.source-grid .between {
+  border-top: 1px solid var(--border);
+  min-height: 45px;
+  padding: 8px 0;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.source-grid {
+  margin: 13px 0 2px;
+}
+.source-grid a {
+  gap: 17px;
+}
+.source-grid span {
+  flex: 1;
+}
+.source-grid b,
+.source-grid svg {
+  color: var(--blue);
+}
+.handbook {
+  border-radius: 20px;
+  padding: 24px 25px;
+  background: #e4efff;
+  border: 1px solid #d5e6ff;
+  overflow: hidden;
+}
+.handbook h2,
+.guidebook h2 {
+  font-size: 19px;
+}
+.handbook p,
+.guidebook p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.handbook .actions {
+  margin-top: 18px;
+  gap: 19px;
+}
+.booklet {
+  padding: 0 0 24px;
+  display: grid;
+  place-items: center;
+}
+.sheet {
+  display: block;
+  position: relative;
+  width: 128px;
+  height: 157px;
+  background: #fff;
+  border-radius: 3px 8px 8px 3px;
+  box-shadow:
+    -1px 2px white,
+    -2px 3px #cbd6e9,
+    -3px 4px white,
+    -4px 5px #bacce1,
+    -9px 14px 18px #3d6c9e25;
+  transform: rotate(7deg);
+  color: #163562;
+  overflow: hidden;
+  padding: 13px 15px;
+}
+.sheet::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 5px;
+  border-right: 1px solid #c5d0e0;
+}
+.sheet span {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.sheet strong {
+  display: block;
+  margin-top: 2px;
+  line-height: 1.26;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+}
+.sheet i {
+  position: absolute;
+  inset: auto 0 0;
+  height: 65px;
+  background: url('./campus.webp') right center/auto 100%;
+}
+.guidebook .link {
+  margin-top: 9px;
+}
+@media (hover: hover) {
+  #categories button:not([aria-pressed='true']):hover {
+    background: #e4edff;
+  }
+  .resource summary:hover h3,
+  .source-grid a:hover {
+    color: var(--blue);
+  }
+}
+@media (max-width: 930px) {
+  .mobile-extra {
+    display: block;
+    color: var(--sub);
+    font-size: 13px;
+    margin-bottom: 8px;
+    background: #f4f7fc;
+    padding: 0 12px;
+    border-radius: 10px;
+  }
+  .mobile-extra summary {
+    min-height: 42px;
+  }
+  .resource-layout {
+    grid-template-columns: 1fr;
+  }
+  .resource-layout .stack {
+    grid-row: 1;
+    grid-template-columns: 1fr 1fr;
+  }
+  .handbook {
+    grid-column: 1/-1;
+    min-height: 100px;
+    padding: 16px 21px;
+  }
+  .booklet {
+    float: left;
+    padding: 2px 28px 8px 6px;
+  }
+  .sheet {
+    zoom: 0.78;
+  }
+  .handbook .actions {
+    margin-top: 9px;
+  }
+  .handbook p {
+    margin-top: 5px;
+  }
+  .guidebook {
+    display: none;
+  }
+}
+@media (max-width: 670px) {
+  .handbook {
+    padding: 17px 19px;
+  }
+  .handbook h2 {
+    font-size: 17px;
+  }
+  .handbook p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .handbook .btn {
+    min-height: 37px;
+    padding: 7px 12px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .handbook .link {
+    font-size: 13px;
+  }
+  .booklet {
+    padding: 6px 21px 12px 4px;
+  }
+  .sheet {
+    zoom: 0.66;
+  }
+  #categories {
+    justify-content: space-between;
+    gap: 3px;
+    margin: 14px 0;
+  }
+  #categories button {
+    padding: 6px 9px;
+    font-size: 13px;
+    min-height: 36px;
+  }
+  .resource summary {
+    padding: 18px 0;
+    gap: 11px;
+  }
+  .resource summary .thumb {
+    width: 37px;
+    height: 37px;
+    border-radius: 10px;
+  }
+  .resource summary .thumb svg {
+    width: 19px;
+  }
+  .resource summary p {
+    font-size: 13px;
+  }
+  .resource h3 {
+    font-size: 15.5px;
+  }
+  .source-meta {
+    gap: 8px;
+  }
+  .source-meta small {
+    font-size: 11.5px;
+  }
+  .material {
+    margin-left: 0;
+    padding: 13px;
+  }
+  .source-grid a {
+    gap: 10px;
+  }
+}
+@media (max-width: 410px) {
+  #categories button {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+  .handbook {
+    padding: 15px;
+  }
+  .handbook .actions {
+    gap: 10px;
+  }
+  .booklet {
+    padding-left: 0;
+    padding-right: 15px;
+  }
+  .sheet {
+    zoom: 0.58;
+  }
+}
+@media (max-width: 355px) {
+  #categories button {
+    padding-inline: 6px;
+  }
+  .resource summary .thumb {
+    display: none;
+  }
+  .booklet {
+    display: none;
+  }
+}

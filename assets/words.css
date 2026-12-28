@@ -1,0 +1,399 @@
+.word-main {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.word-layout .panel {
+  min-width: 0;
+}
+.deck {
+  padding: 18px 30px 21px;
+  position: relative;
+  overflow: hidden;
+}
+.deck-settings,
+#options,
+.round-info,
+.face,
+.say,
+#finished,
+#quick-filters button,
+.vocabulary #list div {
+  display: flex;
+  align-items: center;
+}
+.deck-settings {
+  justify-content: space-between;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--rule);
+  gap: 10px;
+}
+#options {
+  gap: 9px;
+  min-height: 44px;
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 600;
+  text-align: left;
+}
+#options[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+#filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  align-items: end;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--rule);
+}
+#apply {
+  min-height: 45px;
+}
+.round-info {
+  padding: 9px 0 7px;
+  gap: 16px;
+}
+#tag {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--blue);
+}
+#count {
+  margin-left: auto;
+}
+#star {
+  width: 37px;
+  color: #59728e;
+}
+#star[aria-pressed='true'] svg {
+  color: #d28720;
+  fill: #ffd370;
+}
+#bar {
+  height: 5px;
+}
+.face {
+  min-height: 314px;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 0 30px;
+}
+#word,
+#meaning,
+#result {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+#word.en {
+  font: 600 clamp(38px, 4.6vw, 65px)/1.17 var(--latin);
+  cursor: pointer;
+  letter-spacing: -0.025em;
+}
+#word.cn {
+  font-size: clamp(23px, 2.4vw, 36px);
+  line-height: 1.55;
+}
+.say {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  gap: 6px;
+  margin: 17px auto 0;
+  background: #edf4ff;
+  padding: 8px 17px;
+  border-radius: 22px;
+  min-height: 41px;
+}
+#spell {
+  margin-top: 24px;
+  width: min(100%, 405px);
+  text-align: center;
+  font-size: 18px;
+}
+#detail {
+  margin-top: 19px;
+  width: 100%;
+}
+#meaning {
+  font-size: 22px;
+  color: var(--ink);
+  font-weight: 550;
+  line-height: 1.6;
+}
+#result {
+  display: block;
+  color: var(--sub);
+  margin-top: 9px;
+}
+#show {
+  min-height: 53px;
+  font-size: 17px;
+}
+#grades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+#grades button {
+  display: grid;
+  place-items: center;
+  min-height: 63px;
+  font-size: 16px;
+  font-weight: 650;
+  border-radius: 12px;
+  padding: 8px;
+}
+#grades small {
+  color: inherit;
+  font-weight: 400;
+  font-size: 12px;
+}
+#bad {
+  background: #ffedef;
+  color: #a93352;
+}
+#mid {
+  background: #fff3dc;
+  color: #975010;
+}
+#good {
+  background: var(--blue);
+  color: white;
+}
+#finished {
+  gap: 9px;
+  justify-content: center;
+}
+#hint {
+  font-size: 13px;
+  color: var(--sub);
+  text-align: center;
+  margin-top: 12px;
+  min-height: 22px;
+}
+.word-stats h2 {
+  font-size: 19px;
+}
+#whole {
+  margin-top: 15px;
+}
+#quick-filters {
+  margin: 11px 0;
+}
+#quick-filters button {
+  width: 100%;
+  gap: 13px;
+  min-height: 56px;
+  font-weight: 550;
+  text-align: left;
+}
+#quick-filters button + button {
+  border-top: 1px solid var(--rule);
+}
+#quick-filters b {
+  font-size: 16px;
+  margin-left: auto;
+}
+#quick-filters svg:first-child {
+  color: var(--blue);
+}
+#quick-filters [data-scope='star'] svg:first-child {
+  color: #b16c0f;
+}
+#quick-filters [data-scope='wrong'] svg:first-child {
+  color: var(--pink);
+}
+#quick-filters [data-scope='new'] svg:first-child {
+  color: var(--teal);
+}
+#quick-filters svg:last-child {
+  color: var(--quiet);
+}
+.word-stats p {
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--sub);
+}
+.panel.support,
+.panel.vocabulary {
+  padding-block: 10px;
+}
+.support details + details {
+  border-top: 1px solid var(--rule);
+}
+.support summary {
+  min-height: 56px;
+}
+.support details[open] {
+  padding-bottom: 14px;
+}
+.support p {
+  font-size: 13px;
+  color: var(--sub);
+}
+.vocabulary summary {
+  min-height: 50px;
+}
+.vocabulary small {
+  font-weight: 400;
+  margin-left: auto;
+}
+.vocabulary .search {
+  margin: 8px 0;
+}
+#list {
+  max-height: 435px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+.vocabulary #list div {
+  padding: 12px 50px 12px 3px;
+  flex-wrap: wrap;
+  gap: 3px 15px;
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+}
+#list b {
+  font: 600 19px/1.5 var(--latin);
+}
+#list small {
+  width: 100%;
+  font-size: 12px;
+}
+#list button {
+  position: absolute;
+  right: 3px;
+  top: calc(50% - 22px);
+  color: var(--blue);
+}
+@media (hover: hover) {
+  .say:hover {
+    background: #dcecff;
+  }
+  #quick-filters button:hover,
+  #options:hover {
+    color: var(--blue);
+  }
+  #grades button:hover:not(:disabled) {
+    filter: brightness(0.96);
+  }
+}
+@media (min-width: 931px) and (max-width: 1080px) {
+  #filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 930px) {
+  .word-layout .stack {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+  .face {
+    min-height: 275px;
+  }
+}
+@media (max-width: 760px) {
+  .page-title p {
+    font-size: 12px;
+  }
+  .word-layout .stack {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .word-main {
+    gap: 15px;
+  }
+  .word-layout .deck {
+    padding: 9px 18px 16px;
+  }
+  .deck-settings {
+    padding-bottom: 5px;
+  }
+  .round-info {
+    gap: 10px;
+    padding-block: 4px;
+  }
+  #options {
+    font-size: 13px;
+    gap: 6px;
+  }
+  #filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 9px;
+  }
+  #filters select {
+    padding-inline: 7px;
+  }
+  #mix {
+    font-size: 13px;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .face {
+    min-height: 250px;
+    padding-block: 26px;
+  }
+  #word.en {
+    font-size: clamp(34px, 10.5vw, 47px);
+  }
+  #meaning {
+    font-size: 19px;
+  }
+  #hint {
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  #grades {
+    gap: 8px;
+  }
+  .modes button {
+    padding-inline: 13px;
+  }
+  .say {
+    margin-top: 14px;
+  }
+}
+@media (max-width: 615px) {
+  .page-title {
+    align-items: flex-start;
+    display: grid;
+    gap: 14px;
+  }
+  .page-title > div:first-child {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .page-title p {
+    margin: 0;
+  }
+  .modes {
+    justify-content: space-between;
+  }
+  .modes button {
+    flex: 1;
+    padding-inline: 5px;
+    min-height: 36px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 370px) {
+  .face {
+    min-height: 217px;
+  }
+  .word-layout .deck {
+    padding-inline: 13px;
+  }
+  .page-title p {
+    font-size: 11px;
+  }
+  #options {
+    font-size: 12px;
+  }
+  .modes button {
+    font-size: 13px;
+  }
+}
