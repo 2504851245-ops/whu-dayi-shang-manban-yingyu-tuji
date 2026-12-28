@@ -1,5 +1,5 @@
 // 自动生成。编辑 tools/worker.txt，然后运行 node tools/precache.mjs。
-const build = "5720229867e87e";
+const build = "bf91f59836855d";
 const files = [
   "assets/app.png",
   "assets/campus.webp",

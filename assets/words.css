@@ -380,6 +380,12 @@
     font-size: 14px;
   }
 }
+@media (max-width: 460px) {
+  #filters .field:first-child,
+  #filters #apply {
+    grid-column: 1 / -1;
+  }
+}
 @media (max-width: 370px) {
   .face {
     min-height: 217px;
