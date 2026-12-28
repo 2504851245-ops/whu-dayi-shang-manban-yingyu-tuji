@@ -1,6 +1,6 @@
-# 拾词 · 新标准大学英语 4 复习指南
+# 武汉大学大一上慢班英语突击
 
-[学习地图](https://2504851245-ops.github.io/shici-reader/guide.html) · [660 张词卡](https://2504851245-ops.github.io/shici-reader/) · [586 项任务表](tasks.tsv)
+[学习地图](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/guide.html) · [660 张词卡](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/) · [586 项任务表](tasks.tsv)
 
 适用于第三版综合教程 4 与视听说教程 4。无需登录，手机和电脑均可用。按教材目录和课文主题整理，属于同学自用的复习建议。没有官方试题预测，也不提供作业答案。
 
@@ -21,7 +21,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 
 ## 六单元重点
 
-### [U1 Money smarts](https://2504851245-ops.github.io/shici-reader/?u=1)
+### [U1 Money smarts](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=1)
 
 - **主课文**　父亲让女儿算清养狗的长期花费。找出一次性支出与持续支出，再解释结尾的叮嘱为什么有两层含义。
 - **拓展**　在中国留学怎样控制开支？把文中的建议分成固定成本与日常选择两类。
@@ -29,7 +29,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 - **听力**　画出利弊两栏，听到 but 或 however 时标出转折，最后写下决定。
 - **写作**　给新生写理财建议。先点出一项常见开销，再给两条可执行的建议，解释各自能省下什么。
 
-### [U2 A good read](https://2504851245-ops.github.io/shici-reader/?u=2)
+### [U2 A good read](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=2)
 
 - **主课文**　作者把阅读比作进入新世界。找出两个阅读改变人的例子，解释标题中的警告为何带有幽默感。
 - **拓展**　读《老人与海》的书评时，区分情节梗概和评论者对勇气、坚持的评价。
@@ -37,7 +37,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 - **听力**　记下选项和理由，区分说话人最初的偏好与最终的选择。
 - **写作**　为读书通讯写推荐。说明适合谁读，用一个不剧透的细节解释推荐理由，再用排比加强语气。
 
-### [U3 Inside the wardrobe](https://2504851245-ops.github.io/shici-reader/?u=3)
+### [U3 Inside the wardrobe](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=3)
 
 - **主课文**　父亲的军装把战争记忆与穿衣选择串联起来。找出开头与结尾呼应的细节，再比较实用性和时尚压力。
 - **拓展**　梳理领带的起源和社会含义，解释为什么正式场合的着装习惯不容易改变。
@@ -45,7 +45,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 - **听力**　先写听到的事实，再写一句推断，检查语气和上下文能否支撑它。
 - **写作**　写一段展品说明。先说明年代、材质与用途，再用一个可观察的细节解释文化含义。
 
-### [U4 The age of AI](https://2504851245-ops.github.io/shici-reader/?u=4)
+### [U4 The age of AI](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=4)
 
 - **主课文**　城市如何准备迎接 AI？区分现状评估、产业应用和技能培养，为每项建议找到一个具体例子。
 - **拓展**　围绕机器人权利整理支持与反对理由，再区分权利、责任和监管。
@@ -53,7 +53,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 - **听力**　每位发言人单列一行，记录立场、理由和反驳对象。
 - **写作**　写一篇观点文。交代背景，明确立场，用证据支持理由，再回应一个反方观点。
 
-### [U5 Toward a healthier world](https://2504851245-ops.github.io/shici-reader/?u=5)
+### [U5 Toward a healthier world](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=5)
 
 - **主课文**　从志愿者参加疫苗试验的经历入手，标出报道中的时间变化，区分人物感受与记者交代的背景。
 - **拓展**　比较不同志愿者如何应对社区需求。用人物、行动和受益者三列整理事例。
@@ -61,7 +61,7 @@ A 直接训练理解、语言运用与独立输出。B 侧重迁移、拓展和�
 - **听力**　碰到生词继续听，利用解释、举例或反义线索猜义，再回听核对。
 - **写作**　写一篇人物或事件特写。用场景开头，穿插一次回忆，再回到当下交代影响。
 
-### [U6 Past and present](https://2504851245-ops.github.io/shici-reader/?u=6)
+### [U6 Past and present](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/?u=6)
 
 - **主课文**　水下考古如何补充全球贸易史？把沉船、货物和港口遗迹分别对应到可以支持的历史判断。
 - **拓展**　把中亚放入交通网络，说明道路如何影响商品流动与文化交流。

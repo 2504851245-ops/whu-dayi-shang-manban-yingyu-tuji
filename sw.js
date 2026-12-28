@@ -1,4 +1,4 @@
-const id='shici-offline-v3';
+const id='whu-english-v4';
 self.addEventListener('install',e=>e.waitUntil((async()=>{let c=await caches.open(id);await c.addAll(['./','./guide.html','./icon.png','./manifest.webmanifest']);await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await caches.delete('shici-offline-v1');await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{
