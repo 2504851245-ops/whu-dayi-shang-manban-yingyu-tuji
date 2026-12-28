@@ -5,6 +5,16 @@ export const $ = (id) => document.getElementById(id);
 export const main = $('main');
 export const qs = new URLSearchParams(location.search);
 export const project = 'https://github.com/2504851245-ops/whu-dayi-shang-manban-yingyu-tuji';
+const standalone = document.documentElement.hasAttribute('data-standalone');
+// 单文件版用同一份 HTML 的查询参数切换页面，链接可以随文件一起改名或移动。
+function pageUrl(href) {
+  if (!standalone || !href.startsWith('./')) return href;
+  const url = new URL(href, location.href);
+  const page = url.pathname.split('/').pop() || 'index.html';
+  if (!page.endsWith('.html')) return href;
+  url.searchParams.set('view', page === 'index.html' ? 'home' : page.slice(0, -5));
+  return '?' + url.searchParams + url.hash;
+}
 export const esc = (s) =>
   String(s ?? '').replace(
     /[&<>"']/g,
@@ -43,7 +53,9 @@ export function updateQuery(params) {
     if (v == null || v === '') qs.delete(k);
     else qs.set(k, v);
   }
-  history.replaceState(null, '', location.pathname + (qs.size ? '?' + qs : '') + location.hash);
+  if (location.protocol !== 'file:') {
+    history.replaceState(null, '', location.pathname + (qs.size ? '?' + qs : '') + location.hash);
+  }
 }
 let timeout;
 export function toast(message) {
@@ -148,7 +160,7 @@ export function wireStep(part) {
   function finish() {
     planDone(p, i, true);
     const next = following();
-    location.href = next < 0 ? './?plan=' + p + '#route' : stepUrl(p, next);
+    location.href = pageUrl(next < 0 ? './?plan=' + p + '#route' : stepUrl(p, next));
   }
   const next = following();
   const top = $('step-finish');
@@ -251,6 +263,27 @@ const routes = [
   ['guide', './guide.html', '任务清单', 'list-checks'],
   ['resources', './resources.html', '补充资料', 'folder-open'],
 ];
+async function enableOffline() {
+  const output = $('status');
+  output.textContent = '正在准备离线资料';
+  try {
+    const registration = await navigator.serviceWorker.register('./sw.js');
+    const worker = registration.installing || registration.waiting || registration.active;
+    if (!worker) throw Error();
+    const update = () => {
+      if (worker.state === 'activated') output.textContent = '离线已就绪';
+      else if (worker.state === 'redundant') failure();
+    };
+    worker.addEventListener('statechange', update);
+    update();
+  } catch {
+    failure();
+  }
+  function failure() {
+    output.innerHTML = '离线资料未备齐　<button type="button" class="link">重试</button>';
+    output.querySelector('button').onclick = enableOffline;
+  }
+}
 function renderShell() {
   const key = document.body.dataset.view;
   const header = $('site-header');
@@ -291,16 +324,18 @@ function renderShell() {
   m.addEventListener('click', (e) => {
     if (e.target === m) m.close();
   });
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker
-      .register('./sw.js')
-      .then(() => navigator.serviceWorker.ready)
-      .then(() => {
-        $('status').textContent = '离线已就绪';
-      })
-      .catch(() => {
-        $('status').textContent = '离线缓存未完成';
-      });
+  if (standalone) {
+    $('status').textContent = '单文件离线版';
+    document.addEventListener(
+      'click',
+      (event) => {
+        const link = event.target.closest('a[href^="./"]');
+        if (link) link.href = pageUrl(link.getAttribute('href'));
+      },
+      true,
+    );
+  } else if ('serviceWorker' in navigator) {
+    enableOffline();
   } else $('status').textContent = '当前浏览器仅支持在线使用';
 }
 function showRecords() {
@@ -324,6 +359,16 @@ function showRecords() {
     '导出全部进度</button><button id="all-load" class="btn quiet">' +
     icon('upload', 17) +
     '导入备份</button><input type="file" id="all-file" accept=".json,application/json" hidden></div><p role="status" id="import-info"></p><h3>在 iPhone 上使用</h3><p>用 Safari 打开本站，等页脚显示“离线已就绪”，再从分享菜单添加到主屏幕。不同浏览器或主屏幕应用的记录可能独立，换入口可手动导入备份。</p><div class="share-web"><img src="./assets/qr.png" width="116" height="116" alt="本站首页二维码"><p>扫码打开同一个网站。<br>二维码不含你的学习记录。</p></div></div>';
+  if (!standalone) {
+    m.querySelector('.modal-body').insertAdjacentHTML(
+      'beforeend',
+      '<div class="actions extras"><a class="link" href="./share.jpg" download="珞珈英语-复习路线与二维码.jpg">' +
+        icon('download', 16) +
+        '保存转发图</a><a class="link" href="./offline.html" download="珞珈英语-离线版.html">' +
+        icon('download', 16) +
+        '下载电脑离线版</a></div>',
+    );
+  }
   $('close').onclick = () => m.close();
   $('all-save').onclick = backupAll;
   $('all-load').onclick = () => $('all-file').click();

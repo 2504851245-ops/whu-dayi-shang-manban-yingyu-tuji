@@ -1,6 +1,6 @@
 # 武汉大学大一上慢班英语突击
 
-[打开复习网站](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/)　|　[六页期末速查表](review.pdf)　|　[586 项完整任务表](tasks.tsv)
+[打开复习网站](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/)　|　[六页期末速查表](review.pdf)　|　[586 项完整任务表](tasks.tsv)　|　[转发给同学的扫码图](share.jpg)
 
 <img align="right" alt="手机扫码打开复习首页" src="assets/qr.png" width="145">
 
@@ -66,8 +66,10 @@
 3. 同一设备、同一浏览器配置中的访问者共用记录。不同设备、浏览器或主屏幕应用可能使用不同存储空间。
 4. 点右上角“本机进度”导出或导入备份。备份包含复习步骤、任务、词卡、练习与作文草稿，建议私下保存。也兼容旧版拾词的 JSON 备份。清理浏览器数据可能丢失记录。
 
+**电脑断网时也能练。** 联网时在“本机进度”中选“下载电脑离线版”，或打开[单文件版](https://2504851245-ops.github.io/whu-dayi-shang-manban-yingyu-tuji/offline.html)后保存原始 HTML。双击文件即可使用五个页面，内含速查 PDF 和任务表。单文件版与网页版的记录可能独立，换入口或移动文件前请先备份。分享给同学时只发网址或扫码图即可。
+
 ## 维护方式
 
-网站采用静态 HTML、CSS 和 JavaScript 模块，可在仓库根目录运行 `python -m http.server 8000` 预览。修改网页或数据后，运行 `node tools/precache.mjs` 更新离线清单，再运行 `node tools/check.mjs` 检查数据、链接和打包一致性。推送到 main 后由 GitHub Pages 发布。
+网站采用静态 HTML、CSS 和 JavaScript 模块，可在仓库根目录运行 `python -m http.server 8000` 预览。修改网页或数据后，运行 `npm run offline` 更新离线清单和单文件版，再用 `npm test` 检查数据、链接和打包一致性。两条命令只用 Node.js 内置模块。推送到 main 后由 GitHub Pages 发布。
 
 图标来自 Lucide，许可见 [LICENSE-icons.txt](LICENSE-icons.txt)。校园插图为本站绘制。

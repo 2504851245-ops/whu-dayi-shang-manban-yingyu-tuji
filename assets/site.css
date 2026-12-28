@@ -773,6 +773,10 @@ body:has(dialog[open]) {
 .share-web p {
   margin: 0;
 }
+.extras {
+  margin-top: 12px;
+  column-gap: 22px;
+}
 @media (hover: hover) {
   .btn.primary:hover:not(:disabled) {
     background: var(--deep);

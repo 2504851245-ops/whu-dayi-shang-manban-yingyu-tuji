@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "offline": "node tools/precache.mjs",
+    "offline": "node tools/precache.mjs && node tools/standalone.mjs",
     "test": "node tools/check.mjs"
   }
 }

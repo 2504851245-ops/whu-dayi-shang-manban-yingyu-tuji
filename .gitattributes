@@ -10,4 +10,7 @@
 *.svg text eol=lf
 *.png binary
 *.webp binary
+*.jpg binary
+offline.html linguist-generated=true
+sw.js linguist-generated=true
 *.pdf binary

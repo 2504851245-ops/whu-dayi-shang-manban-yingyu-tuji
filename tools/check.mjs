@@ -91,4 +91,5 @@ for (const path of ['index.html', 'study.html', 'guide.html', 'words.html', 'res
     assert.ok(existsSync(asset), asset);
 }
 execFileSync(process.execPath, ['tools/precache.mjs', '--check'], { stdio: 'inherit' });
+execFileSync(process.execPath, ['tools/standalone.mjs', '--check'], { stdio: 'inherit' });
 console.log('计划、词卡、任务、教材范围、练习和离线资源校验通过。');
